@@ -59,4 +59,5 @@ Zendesk Sell (formerly Base) is the web and mobile-based customer relationship m
 
 ## Bibliography
 https://freshdesk.com/helpdesk-management/ticketing-system
+
 https://www.softwareadvice.com/crm/it-ticketing-comparison/
